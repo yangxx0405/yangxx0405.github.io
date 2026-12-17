@@ -36,7 +36,7 @@ const graph = {
             source: "Erdos", target: "Chung",
             papers:
                 `FAN CHUNG, PAUL ERDŐS, and Ronald Graham. <br>
-              <b><a href="https://www.renyi.hu/~p_erdos/1979-16.pdf">On the Product of the Point and Line Covering Numbers of a Graph.</a></b> <br>
+              <b>On the Product of the Point and Line Covering Numbers of a Graph.</b> <br>
               <i>Annals of the New York Academy of Sciences 319 (1979), 597–602.</i>`
         },
         {
@@ -91,7 +91,7 @@ const graph = {
             source: "Chung", target: "Suri",
             papers:
                 `Daniel Bienstock, FAN CHUNG, Michael L. Fredman, Alejandro A. Schäffer, Peter W. Shor, and SUBHASH SURI. <br>
-              <b><a href="https://fanchung.ucsd.edu/mypaps/fanpap/122saddle.pdf">A Note on Finding a Strict Saddlepoint.</a></b> <br>
+              <b>A Note on Finding a Strict Saddlepoint.</b> <br>
               <i>The American Mathematical Monthly 98(5) (1991), 418–419.</i>`
         },
         {
@@ -147,7 +147,7 @@ const graph = {
           papers:
             "SUJOY BHORE, Subhash Suri, Jie Xue, XIONGXIN YANG, and Jiumu Zhu. <br>\
               <b> Near-Optimal Dynamic Data Structures for Maximum Depth and Klee’s Measure of Boxes. </b> <br>\
-              <i> <a href=\"https://doi.org/10.4230/LIPIcs.ICALP.2026.34\">ICALP 2026</a>. </i>"
+              <i> ICALP 2026. </i>"
         },
         {
           source: "Vigoda", target: "You",
@@ -160,7 +160,7 @@ const graph = {
             source: "Suri", target: "You", papers:
                 "SUBHASH SURI, Jie Xue, XIONGXIN YANG, and Jiumu Zhu. <br>\
               <b> Dynamic Maximum Depth of Geometric Objects. </b> <br>\
-              In <i> International Symposium on Computational Geometry (<a href=\"https://doi.org/10.4230/LIPIcs.SoCG.2025.77\">SoCG 2025</a>). </i>" },
+              In <i> International Symposium on Computational Geometry (SoCG 2025). </i>" },
     ],
 };
 
