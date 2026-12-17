@@ -1,15 +1,16 @@
 // 1. 数据定义 (包含所有节点和连线)
 const graph = {
     nodes: [
-        { id: "Erdos", name: "Paul Erdös", erdosNumber: 0 },
+        { id: "Erdos", name: "Paul Erdős", erdosNumber: 0 },
+        { id: "Valtr", name: "Pavel Valtr", erdosNumber: 1 },
         { id: "Alon", name: "Noga Alon", erdosNumber: 1 },
         { id: "Aronov", name: "Boris Aronov", erdosNumber: 1 },
-        { id: "Luczak", name: "Tomasz Łuczak", erdosNumber: 1 },
+        { id: "Chung", name: "Fan Chung", erdosNumber: 1 },
         { id: "Moran", name: "Shlomo Moran", erdosNumber: 1 },
         { id: "Pollack", name: "Richard M. Pollack", erdosNumber: 1 },
-        { id: "Tetali", name: "Prasad Tetali", erdosNumber: 1 },
-        { id: "Valtr", name: "Pavel Valtr", erdosNumber: 1 },
         { id: "Yao", name: "Frances Foong Yao", erdosNumber: 1 },
+        { id: "Luczak", name: "Tomasz Łuczak", erdosNumber: 1 },
+        { id: "Tetali", name: "Prasad Tetali", erdosNumber: 1 },
         { id: "Bhore", name: "Sujoy Bhore", erdosNumber: 2 },
         { id: "Suri", name: "Subhash Suri", erdosNumber: 2 },
         { id: "Vigoda", name: "Eric Vigoda", erdosNumber: 2 },
@@ -19,7 +20,7 @@ const graph = {
         {
             source: "Erdos", target: "Aronov",
             papers:
-                "BORIS ARONOVL, PAUL ERDÖS, Wayne Goddard, and Daniel J. Kleitman, Michael Klugerman, János Pach, and Leonard J. Schulman. <br>\
+                "BORIS ARONOV, PAUL ERDŐS, Wayne Goddard, Daniel J. Kleitman, Michael Klugerman, János Pach, and Leonard J. Schulman. <br>\
               <b> Crossing Families. </b> <br>\
               In <i> Proceedings of the seventh annual symposium on Computational geometry (SCG 1991). </i>"
 
@@ -27,49 +28,56 @@ const graph = {
         {
             source: "Erdos", target: "Alon",
             papers:
-                "NOGA ALON and PAUL ERDÖS. <br>\
+                "NOGA ALON and PAUL ERDŐS. <br>\
               <b> An Application of Graph Theory to Additive Number Theory. </b> <br>\
               <i> European J. Combin. 6.3 (1985): 201-203. </i>"
         },
         {
+            source: "Erdos", target: "Chung",
+            papers:
+                `FAN CHUNG, PAUL ERDŐS, and Ronald Graham. <br>
+              <b><a href="https://www.renyi.hu/~p_erdos/1979-16.pdf">On the Product of the Point and Line Covering Numbers of a Graph.</a></b> <br>
+              <i>Annals of the New York Academy of Sciences 319 (1979), 597–602.</i>`
+        },
+        {
             source: "Erdos", target: "Pollack",
             papers:
-                "PAUL ERDÖS, János Pach, Ronald Graham, RICHARD M. POLLACK, and Zsolt Tuza. <br>\
+                "PAUL ERDŐS, János Pach, Ronald Graham, RICHARD M. POLLACK, and Zsolt Tuza. <br>\
               <b> Radius, Diameter, and Minimum Degree. </b> <br>\
               <i> J. Combin. Theory, Series B 47.1 (1989): 73-79. </i>"
         },
         {
           source: "Erdos", target: "Valtr",
           papers:
-            "PAUL ERDÖS, Zsolt Tuza, and PAVEL VALTR. <br>\
+            "PAUL ERDŐS, Zsolt Tuza, and PAVEL VALTR. <br>\
               <b> Ramsey-remainder. </b> <br>\
               <i> European J. Combin. 17.6 (1996): 519-532. </i>"
         },
         {
             source: "Erdos", target: "Yao",
             papers:
-                "Fan Chung, PAUL ERDÖS, Ronald Graham, and FRANCES FOONG YAO. <br>\
+                "Fan Chung, PAUL ERDŐS, Ronald Graham, Stanisław Ulam, and FRANCES FOONG YAO. <br>\
               <b> Minimal Decompositions of Two Graphs into Pairwise Isomorphic Subgraphs. </b> <br>\
               In <i> Proceedings of 10th Southeastern International Conference on Combinatorics, Graph Theory and Computing (SEICCGTC 1979). </i>"
         },
         {
             source: "Erdos", target: "Moran",
             papers:
-                "PAUL ERDÖS, Nathan Linial, and SHOLMO MORAN. <br>\
+                "PAUL ERDŐS, Nathan Linial, and SHLOMO MORAN. <br>\
               <b> Extremal Problems on Permutations Under Cyclic Equivalence. </b> <br>\
               <i> Discrete Math. 64.1 (1987): 1-11. </i>"
         },
         {
             source: "Erdos", target: "Luczak",
             papers:
-                "PAUL ERDÖS, TOMASZ ŁUCZAK, and Joel H. Spencer. <br>\
+                "PAUL ERDŐS, TOMASZ ŁUCZAK, and Joel H. Spencer. <br>\
               <b> Subgraphs of Large Minimal Degree. </b> <br>\
               In <i> Random Graphs, Vol. 2 (1992): 59-66. </i>"
         },
         {
             source: "Erdos", target: "Tetali",
             papers:
-                "PAUL ERDÖS and PRASAD TETALI. <br>\
+                "PAUL ERDŐS and PRASAD TETALI. <br>\
               <b> Representations of Integers as the Sum of $k$ Terms. </b> <br>\
               <i> Random Structures & Algorithms 1.3 (1990): 245-261. </i>"
         },
@@ -79,6 +87,13 @@ const graph = {
                 "Pankaj K. Agarwal, NOGA ALON, Boris Aronov, and SUBHASH SURI. <br>\
               <b> Can Visibility Graphs be Represented Compactly? </b> <br>\
               In <i> Proceedings of the ninth annual symposium on Computational geometry (SCG 1993). </i>" },
+        {
+            source: "Chung", target: "Suri",
+            papers:
+                `Daniel Bienstock, FAN CHUNG, Michael L. Fredman, Alejandro A. Schäffer, Peter W. Shor, and SUBHASH SURI. <br>
+              <b><a href="https://fanchung.ucsd.edu/mypaps/fanpap/122saddle.pdf">A Note on Finding a Strict Saddlepoint.</a></b> <br>
+              <i>The American Mathematical Monthly 98(5) (1991), 418–419.</i>`
+        },
         {
             source: "Pollack", target: "Suri",
             papers:
@@ -102,8 +117,8 @@ const graph = {
         {
             source: "Moran", target: "Suri",
             papers:
-                "Alok Aggarwal, SHOLMO MORAN, Peter W. Shor, and SUBHASH SURI. <br>\
-              <b> Computing the Minimum Visible Vertex Distance Between Two Polygons: Preliminar Version. </b> <br>\
+                "Alok Aggarwal, SHLOMO MORAN, Peter W. Shor, and SUBHASH SURI. <br>\
+              <b> Computing the Minimum Visible Vertex Distance Between Two Polygons: Preliminary Version. </b> <br>\
               In <i> Algorithms and Data Structures: Workshop (WADS 1989). </i>"
         },
         {
@@ -132,7 +147,7 @@ const graph = {
           papers:
             "SUJOY BHORE, Subhash Suri, Jie Xue, XIONGXIN YANG, and Jiumu Zhu. <br>\
               <b> Near-Optimal Dynamic Data Structures for Maximum Depth and Klee’s Measure of Boxes. </b> <br>\
-              <i> Preprint. </i>"
+              <i> <a href=\"https://doi.org/10.4230/LIPIcs.ICALP.2026.34\">ICALP 2026</a>. </i>"
         },
         {
           source: "Vigoda", target: "You",
@@ -145,7 +160,7 @@ const graph = {
             source: "Suri", target: "You", papers:
                 "SUBHASH SURI, Jie Xue, XIONGXIN YANG, and Jiumu Zhu. <br>\
               <b> Dynamic Maximum Depth of Geometric Objects. </b> <br>\
-              In <i> International Symposium on Computational Geometry (SoCG 2025). </i>" },
+              In <i> International Symposium on Computational Geometry (<a href=\"https://doi.org/10.4230/LIPIcs.SoCG.2025.77\">SoCG 2025</a>). </i>" },
     ],
 };
 
@@ -217,7 +232,7 @@ const link = svg
         // 1. 更新 HTML 内容
         const infoBox = d3.select("#edge-info");
         infoBox.html(
-            `<p>The first co-authored paper of ${d.source.name} and ${d.target.name}: </p> ${d.papers} `
+            `<p>${d.source.name} and ${d.target.name}</p> ${d.papers}`
         );
 
         // 2. 🔴 关键一步：告诉 MathJax 重新渲染 infoBox 里的内容
@@ -268,9 +283,14 @@ const label = svg
     .append("text")
     .attr("x", d => d.x) // 直接使用计算好的坐标
     .attr("y", d => d.y)
-    .attr("dy", -20)     // 文字向上偏移，不遮挡节点
+    .attr("dy", d => d.y > height / 2 ? 30 : -20)
     .attr("text-anchor", "middle")
     .style("font-size", "14px")
     .style("font-weight", "bold")
+    .style("pointer-events", "none")
+    .style("paint-order", "stroke")
+    .style("stroke", "#fff")
+    .style("stroke-width", 4)
+    .style("stroke-linejoin", "round")
     .style("fill", "#333")
     .text(d => d.name);
